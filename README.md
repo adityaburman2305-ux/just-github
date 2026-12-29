@@ -1,2 +1,3 @@
 # just-github
-ghghg
+just exploring github
+author-Aditya Burman
